@@ -1,4 +1,5 @@
-package br.com.senai.projeto;
+package br.com.senai.projeto.controller;
+import br.com.senai.projeto.model.Aluno;
 import org.springframework.web.bind.annotation.*;
 import java.util.ArrayList;
 import java.util.List;
